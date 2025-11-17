@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>07 Antalya Kamera Sistemleri</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: url('OFİSUYGULAMA.jpg') no-repeat center center fixed;
+        background-size: cover;
+        color: white;
+        text-shadow: 2px 2px 4px #000;
+    }
+    h1 {
+        text-align: center;
+        font-size: 42px;
+        margin-top: 20px;
+        font-weight: bold;
+    }
+    .slider {
+        overflow: hidden;
+        width: 100%;
+        height: 350px;
+        position: relative;
+        margin-top: 20px;
+    }
+    .slide-track {
+        display: flex;
+        width: calc(350px * 18);
+        animation: scroll 45s linear infinite;
+    }
+    .slide-track img {
+        width: 350px;
+        height: 350px;
+        object-fit: contain;
+        margin-right: 20px;
+        transition: transform 0.5s;
+        cursor: pointer;
+    }
+    .slide-track img:hover {
+        transform: scale(1.15);
+    }
+    @keyframes scroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+    }
+
+    .section {
+        padding: 30px;
+        background: rgba(0,0,0,0.65);
+        margin: 20px;
+        border-radius: 10px;
+    }
+    .services {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+    .service-box {
+        background: rgba(255,255,255,0.1);
+        padding: 25px;
+        width: 260px;
+        margin: 10px;
+        text-align: center;
+        border-radius: 10px;
+        font-size: 18px;
+        transition: transform .4s, background .4s;
+    }
+    .service-box:hover {
+        transform: scale(1.05);
+        background: rgba(255,255,255,0.25);
+    }
+    #whatsapp-btn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #25d366;
+        padding: 15px 20px;
+        border-radius: 50px;
+        color: white;
+        font-size: 18px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+
+<h1><img src="kamera güvenlik sist.png" style="width:180px; filter: drop-shadow(0 0 8px #000);"><br>07 ANTALYA KAMERA SİSTEMLERİ</h1>
+
+<!-- Slider -->
+<div class="slider">
+    <div class="slide-track">
+        <img src="HİKVİSİONAPP.png" />
+        <img src="HİKVİSİONBULLET.png" />
+        <img src="EVBULLET.jpg" />
+        <img src="O-KAMWİFİKAMERA.jpg" />
+        <img src="DAHUA BLULLET.jpg" />
+        <img src="DAHUADOMEREKLAM.jpeg" />
+        <img src="DISBULLETARIZA.jpg" />
+        <img src="DISMEKAN380.jpg" />
+        <img src="HİKVİSİON DOM.jpeg" />
+        <!-- tekrar ederek kesintisiz akış -->
+        <img src="HİKVİSİONAPP.png" />
+        <img src="HİKVİSİONBULLET.png" />
+        <img src="EVBULLET.jpg" />
+        <img src="O-KAMWİFİKAMERA.jpg" />
+        <img src="DAHUA BLULLET.jpg" />
+        <img src="DAHUADOMEREKLAM.jpeg" />
+        <img src="DISBULLETARIZA.jpg" />
+        <img src="DISMEKAN380.jpg" />
+        <img src="HİKVİSİON DOM.jpeg" />
+    </div>
+</div>
+
+<script>
+    let sliderImages = document.querySelectorAll('.slider img');
+    let index = 0;
+
+    function animateSlider() {
+        let current = sliderImages[index];
+        current.classList.remove('active');
+        current.classList.add('previous');
+
+        index = (index + 1) % sliderImages.length;
+
+        let next = sliderImages[index];
+        next.classList.remove('previous');
+        next.classList.add('active');
+    }
+
+    setInterval(animateSlider, 5000);
+
+    sliderImages.forEach(img => {
+        img.addEventListener('click', function(){
+            this.style.transform = 'scale(1.3)';
+            setTimeout(() => {
+                this.style.transform = 'scale(1)';
+            }, 1500);
+        });
+    });
+</script>
+
+<div class="section">
+    <h2>Hizmetlerimiz</h2>
+    <div class="services">
+        <div class="service-box"><b>Teknik Servis</b><br><br>Her marka kamera sisteminiz için profesyonel onarım, bakım ve iyileştirme hizmetleri sunuyoruz.</div>
+        <div class="service-box"><b>Montaj</b><br><br>Binalar, iş yerleri ve açık alanlar için kablolu/kablosuz kamera montajı uzman ekip tarafından yapılır.</div>
+        <div class="service-box"><b>Kurulum</b><br><br>Kayıt cihazı, uzaktan izleme ve mobil uygulama entegrasyonu dahil eksiksiz kurulum.</div>
+        <div class="service-box"><b>Arıza Tespiti</b><br><br>Kameralarda görüntü kaybı, gece görüş arızası ve internet bağlantı sorunları hızlı tespit edilir.</div>
+        <div class="service-box"><b>Güvenlik Kamerası Satışı</b><br><br>Hikvision, Dahua, Wi-Fi kamera, solar kameralar ve tüm profesyonel güvenlik ürünleri.</div>
+        <div class="service-box"><b>Uzaktan İzleme Sistemleri</b><br><br>Dilediğiniz her yerden 7/24 canlı izleme ve kayıt kontrolü.</div>
+    </div>
+        <div class="service-box">Montaj</div>
+        <div class="service-box">Kurulum</div>
+        <div class="service-box">Arıza Tespiti</div>
+        <div class="service-box">Güvenlik Kamerası Satışı</div>
+        <div class="service-box">Uzaktan İzleme Sistemleri</div>
+    </div>
+</div>
+
+<a id="whatsapp-btn" href="https://wa.me/905330181205" target="_blank">WhatsApp</a>
+
+</body>
+</html>
